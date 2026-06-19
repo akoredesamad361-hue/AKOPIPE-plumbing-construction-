@@ -46,7 +46,7 @@ header{
     gap:12px;
 }
 
-.logo img{
+.logo.png{
     width:60px;
     height:60px;
     border-radius:50%;
